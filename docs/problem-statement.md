@@ -1,0 +1,1 @@
+FinLedger is a secure fintech backend system that manages user accounts, wallets, and financial transactions using a double-entry ledger system. The platform ensures data consistency, auditability, and security while being scalable and observable using modern cloud-native technologies.
